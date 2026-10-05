@@ -7,7 +7,7 @@ on:
 
 env:
   REGISTRY: ghcr.io
-  IMAGEN: ${{ github.repository }}
+  IMAGEN: crixpsitos/sena-docker
 
 jobs:
   construir-y-publicar:
