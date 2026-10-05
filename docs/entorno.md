@@ -9,7 +9,9 @@
 | Arquitectura | x86_64 (amd64) |
 | Memoria RAM | 19 GiB |
 | Virtualización | VT-x habilitada |
-| Disco libre | 15 GB o más (tras liberar espacio) |
+| Disco libre | 15G en `/` (`df -h /`, medición actual) |
+| Integrante 2 | PENDIENTE (completar por el estudiante) |
+| Integrante 3 | PENDIENTE (completar por el estudiante) |
 
 ## Ruta de instalación
 
@@ -36,3 +38,4 @@ Salida de `docker context ls`:
 
 - Espacio en disco: el equipo tenía 9,4 GB libres (92 % usado), por debajo del mínimo de 15 GB de la guía. Se liberó espacio con `apt clean`, `apt autoremove` y `journalctl --vacuum-size` hasta superar los 15 GB.
 - Versión de Compose: la guía indica v2.x, pero la versión instalada es v5.5.1, que es posterior y se usa igual con el subcomando `docker compose`.
+- Ruta de datos: PostgreSQL 18 almacena el clúster bajo `/var/lib/postgresql/18/docker`; el volumen debe montarse en `/var/lib/postgresql`, no en `/var/lib/postgresql/data`.
