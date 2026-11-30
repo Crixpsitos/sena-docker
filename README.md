@@ -1,5 +1,7 @@
 # Despliegue de aplicaciones y servicios en contenedores Docker
 
+**Estudiante:** CRISTIAN ANDRES PEÑA MONTEALEGRE
+
 Práctica SENA GFPI-F-135: Nginx actúa como proxy inverso de una API FastAPI; la API consulta PostgreSQL y cuenta visitas en un volumen persistente. Los tres servicios comparten una red interna y solo Nginx publica un puerto. Ver [requisitos](docs/requisitos.md), [arquitectura](docs/arquitectura.png), [manual técnico](docs/manual-tecnico.md) y [pruebas realizadas](docs/pruebas.md).
 
 ## Requisitos
